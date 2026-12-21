@@ -4,7 +4,7 @@
 
 Construyo sistemas — escalables, robustos y bien estructurados.
 
-[GitHub](https://github.com/joex-beep) · [Email](mailto:tu-correo@gmail.com) 
+[GitHub](https://github.com/joex-beep) · [Email](mailto:joelhuamanchumo05@gmail.com) 
 
 ---
 
